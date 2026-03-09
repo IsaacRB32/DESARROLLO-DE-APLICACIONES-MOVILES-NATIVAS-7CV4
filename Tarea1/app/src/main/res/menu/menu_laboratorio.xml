@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_mainframe"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="Mainframe" />
+
+    <item
+        android:id="@+id/nav_override"
+        android:icon="@android:drawable/ic_lock_lock"
+        android:title="Anular" />
+
+    <item
+        android:id="@+id/nav_scanner"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="Escáner" />
+
+    <item
+        android:id="@+id/nav_logs"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="Datos" />
+
+    <item
+        android:id="@+id/nav_escape"
+        android:icon="@android:drawable/ic_menu_directions"
+        android:title="Escape" />
+
+</menu>

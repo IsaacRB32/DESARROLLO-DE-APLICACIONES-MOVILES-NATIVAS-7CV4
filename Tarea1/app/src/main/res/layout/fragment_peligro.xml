@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/transparent"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ESTADO FÍSICO Y ALERTAS"
+        android:textColor="#B71C1C"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Explicación: Los elementos de información muestran el estatus actual del sistema al usuario (ImageView, TextView, ProgressBar) sin que este pueda modificarlos directamente."
+        android:textColor="#888888"
+        android:textSize="14sp"
+        android:layout_marginBottom="32dp" />
+
+    <ImageView
+        android:id="@+id/iv_alerta"
+        android:layout_width="332dp"
+        android:layout_height="177dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="Icono de advertencia de peligro"
+        android:src="@drawable/richard" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Signos Vitales: Taquicardia severa"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Advertencia: El ruido de tu respiración y los latidos rápidos pueden atraer a los Variantes del Pabellón B. Mantén un perfil bajo."
+        android:textColor="#CCCCCC"
+        android:textSize="14sp"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estamina Restante para Huir:"
+        android:textColor="#B71C1C"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <ProgressBar
+        android:id="@+id/pb_estamina"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="35"
+        android:progressTint="#B71C1C"
+        android:scaleY="2"/>
+    <Button
+        android:id="@+id/btn_bajar_lab"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DESCENDER AL LABORATORIO"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#0A0A0A"
+        android:layout_marginTop="24dp"
+        android:minHeight="48dp" />
+
+</LinearLayout>

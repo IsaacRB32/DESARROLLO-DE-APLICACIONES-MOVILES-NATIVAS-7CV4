@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="@android:color/transparent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TERMINAL DE ACCESO MURKOFF"
+        android:textColor="#4CAF50"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Explicación: Los TextFields (EditText) permiten al usuario ingresar datos alfanuméricos. Aquí se utilizan para la autenticación en el sistema de seguridad."
+        android:textColor="#888888"
+        android:textSize="14sp"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ID de Empleado:"
+        android:textColor="#4CAF50"/>
+
+    <EditText
+        android:id="@+id/et_empleado_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="Ej. UPSHUR-M"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#444444"
+        android:inputType="text"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Código de Autorización:"
+        android:textColor="#4CAF50"/>
+
+    <EditText
+        android:id="@+id/et_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="Ingrese contraseña"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#444444"
+        android:inputType="textPassword"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btn_iniciar_sesion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="INICIAR PROTOCOLO"
+        android:backgroundTint="#B71C1C"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="24dp"
+        android:minHeight="48dp" />
+
+</LinearLayout>

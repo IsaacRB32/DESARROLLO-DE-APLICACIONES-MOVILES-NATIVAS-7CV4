@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@android:color/transparent"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CONFIGURACIÓN DE SENSORES"
+        android:textColor="#4CAF50"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Explicación: Los elementos de selección (Switch, CheckBox, RadioButton) permiten al usuario cambiar estados o elegir entre opciones de configuración del equipo."
+        android:textColor="#888888"
+        android:textSize="14sp"
+        android:layout_marginBottom="32dp" />
+
+    <Switch
+        android:id="@+id/switch_mic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Micrófono Direccional"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:minHeight="48dp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Filtro de Evidencia (Permite varios):"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="8dp"/>
+
+    <CheckBox
+        android:id="@+id/cb_docs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Documentos de Murkoff"
+        android:textColor="#FFFFFF"
+        app:buttonTint="#4CAF50"
+        android:minHeight="48dp"/>
+
+    <CheckBox
+        android:id="@+id/cb_audio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grabaciones de Pacientes"
+        android:textColor="#FFFFFF"
+        app:buttonTint="#4CAF50"
+        android:minHeight="48dp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sector de Escaneo (Solo uno):"
+        android:textColor="#4CAF50"
+        android:layout_marginBottom="8dp"/>
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rb_pabellon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pabellón Masculino"
+            android:textColor="#FFFFFF"
+            app:buttonTint="#4CAF50"
+            android:minHeight="48dp"/>
+
+        <RadioButton
+            android:id="@+id/rb_lab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Laboratorio Subterráneo"
+            android:textColor="#FFFFFF"
+            app:buttonTint="#4CAF50"
+            android:minHeight="48dp"/>
+    </RadioGroup>
+
+</LinearLayout>
